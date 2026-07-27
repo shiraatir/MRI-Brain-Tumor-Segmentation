@@ -1,0 +1,31 @@
+# MRI data and local data link
+data
+data/
+*.h5
+*.nii
+*.nii.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter and VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# HPC job outputs
+*.out
+*.err
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated medical-image figures
+results/figures/
+
+# Generated slice-level tables
+results/tables/slice_level_summary.csv
+results/tables/slice_level_summary_with_split.csv
