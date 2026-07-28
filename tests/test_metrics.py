@@ -1,6 +1,6 @@
 import numpy as np
 
-from metrics import dice_score, iou_score
+from src.metrics import dice_score, iou_score
 
 
 def run_test(

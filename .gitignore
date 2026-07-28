@@ -29,3 +29,8 @@ results/figures/
 # Generated slice-level tables
 results/tables/slice_level_summary.csv
 results/tables/slice_level_summary_with_split.csv
+
+# Model checkpoints
+results/checkpoints/
+*.pt
+*.pth

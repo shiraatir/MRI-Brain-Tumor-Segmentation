@@ -1,4 +1,4 @@
-from data_loading import (
+from src.data_loading import (
     get_split_files,
     load_h5_slice,
 )

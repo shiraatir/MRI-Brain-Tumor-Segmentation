@@ -1,10 +1,10 @@
 import numpy as np
 
-from data_loading import (
+from src.data_loading import (
     get_split_volume_ids,
     load_ground_truth_volume,
 )
-from metrics import dice_score, iou_score
+from src.metrics import dice_score, iou_score
 
 
 # We use validation rather than test, so the test set remains untouched.
