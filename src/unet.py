@@ -22,7 +22,7 @@ class DoubleConv(nn.Module):
     """
     Two consecutive 3x3 convolution blocks.
 
-    Each convolution is followed by batch normalization
+    Each convolution is followed by group normalization
     and a ReLU activation.
     """
 
@@ -34,26 +34,32 @@ class DoubleConv(nn.Module):
         super().__init__()
 
         self.block = nn.Sequential(
-            nn.Conv2d(
-                in_channels=in_channels,
-                out_channels=out_channels,
-                kernel_size=3,
-                padding=1,
-                bias=False,
-            ),
-            nn.BatchNorm2d(out_channels),
-            nn.ReLU(inplace=True),
+        nn.Conv2d(
+            in_channels=in_channels,
+            out_channels=out_channels,
+            kernel_size=3,
+            padding=1,
+            bias=False,
+        ),
+        nn.GroupNorm(
+            num_groups=8,
+            num_channels=out_channels,
+        ),
+        nn.ReLU(inplace=True),
 
-            nn.Conv2d(
-                in_channels=out_channels,
-                out_channels=out_channels,
-                kernel_size=3,
-                padding=1,
-                bias=False,
-            ),
-            nn.BatchNorm2d(out_channels),
-            nn.ReLU(inplace=True),
-        )
+        nn.Conv2d(
+            in_channels=out_channels,
+            out_channels=out_channels,
+            kernel_size=3,
+            padding=1,
+            bias=False,
+        ),
+        nn.GroupNorm(
+            num_groups=8,
+            num_channels=out_channels,
+        ),
+        nn.ReLU(inplace=True),
+    )
 
     def forward(
         self,
