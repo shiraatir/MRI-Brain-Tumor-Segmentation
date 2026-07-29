@@ -1,0 +1,133 @@
+Training configuration
+----------------------
+Device: cuda
+Epochs: 10
+Batch size: 8
+Learning rate: 0.001
+Base channels: 16
+Number of workers: 4
+GPU: NVIDIA GeForce GTX 1080 Ti
+
+Dataset sizes
+-------------
+Train slices: 39990
+Validation slices: 8525
+Train batches: 4999
+Validation batches: 1066
+
+Trainable parameters: 1,942,721
+
+Starting training
+=================
+
+Epoch 1/10
+----------------------------
+Train loss: 0.3064
+Train Dice: 0.7820
+Validation loss: 0.1508
+Validation volume Dice: 0.8370
+Validation volume IoU: 0.7455
+Validation volumes: 55
+Epoch time: 293.0 seconds
+New best model saved.
+
+Epoch 2/10
+----------------------------
+Train loss: 0.1436
+Train Dice: 0.8848
+Validation loss: 0.1434
+Validation volume Dice: 0.8668
+Validation volume IoU: 0.7788
+Validation volumes: 55
+Epoch time: 295.0 seconds
+New best model saved.
+
+Epoch 3/10
+----------------------------
+Train loss: 0.1336
+Train Dice: 0.8960
+Validation loss: 0.1331
+Validation volume Dice: 0.8674
+Validation volume IoU: 0.7857
+Validation volumes: 55
+Epoch time: 295.3 seconds
+New best model saved.
+
+Epoch 4/10
+----------------------------
+Train loss: 0.1276
+Train Dice: 0.9009
+Validation loss: 0.1293
+Validation volume Dice: 0.8658
+Validation volume IoU: 0.7855
+Validation volumes: 55
+Epoch time: 294.8 seconds
+
+Epoch 5/10
+----------------------------
+Train loss: 0.1221
+Train Dice: 0.9062
+Validation loss: 0.1343
+Validation volume Dice: 0.8784
+Validation volume IoU: 0.7961
+Validation volumes: 55
+Epoch time: 293.4 seconds
+New best model saved.
+
+Epoch 6/10
+----------------------------
+Train loss: 0.1165
+Train Dice: 0.9105
+Validation loss: 0.1254
+Validation volume Dice: 0.8729
+Validation volume IoU: 0.7913
+Validation volumes: 55
+Epoch time: 294.0 seconds
+
+Epoch 7/10
+----------------------------
+Train loss: 0.1118
+Train Dice: 0.9128
+Validation loss: 0.1262
+Validation volume Dice: 0.8857
+Validation volume IoU: 0.8040
+Validation volumes: 55
+Epoch time: 294.8 seconds
+New best model saved.
+
+Epoch 8/10
+----------------------------
+Train loss: 0.1099
+Train Dice: 0.9153
+Validation loss: 0.1250
+Validation volume Dice: 0.8678
+Validation volume IoU: 0.7834
+Validation volumes: 55
+Epoch time: 294.7 seconds
+
+Epoch 9/10
+----------------------------
+Train loss: 0.1074
+Train Dice: 0.9174
+Validation loss: 0.1237
+Validation volume Dice: 0.8615
+Validation volume IoU: 0.7809
+Validation volumes: 55
+Epoch time: 293.9 seconds
+
+Epoch 10/10
+----------------------------
+Train loss: 0.1057
+Train Dice: 0.9187
+Validation loss: 0.1204
+Validation volume Dice: 0.8797
+Validation volume IoU: 0.8019
+Validation volumes: 55
+Epoch time: 294.1 seconds
+
+Training completed
+==================
+Best epoch: 7
+Best validation Dice: 0.8857
+Best checkpoint: /truenas/home/atirs/MRI_Final_Project/results/checkpoints/best_unet.pt
+Training history: /truenas/home/atirs/MRI_Final_Project/results/logs/unet_training_history.csv
