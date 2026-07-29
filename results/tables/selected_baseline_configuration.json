@@ -1,0 +1,9 @@
+{
+    "aggregation": "max",
+    "anomaly_threshold": 3.0,
+    "minimum_component_size": 50,
+    "opening_iterations": 1,
+    "closing_iterations": 2,
+    "validation_mean_dice": 0.2472,
+    "validation_mean_iou": 0.1486
+}
