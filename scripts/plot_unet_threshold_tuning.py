@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 Plot U-Net validation performance as a function of the
 probability threshold.

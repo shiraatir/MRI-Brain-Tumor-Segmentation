@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 Compare several anomaly-score thresholds on one representative
 validation slice.

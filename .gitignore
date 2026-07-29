@@ -33,4 +33,4 @@ results/tables/slice_level_summary_with_split.csv
 # Model checkpoints
 results/checkpoints/
 *.pt
-*.pth
+*.pth.hypothesis/

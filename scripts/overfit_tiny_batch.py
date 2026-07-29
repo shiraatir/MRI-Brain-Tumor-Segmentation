@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 Overfit a fixed, tiny batch of real MRI slices.
 

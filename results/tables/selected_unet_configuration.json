@@ -1,5 +1,5 @@
 {
-    "checkpoint": "/truenas/home/atirs/MRI_Final_Project/results/checkpoints/best_unet.pt",
+    "checkpoint": "results/checkpoints/best_unet.pt",
     "checkpoint_epoch": 7,
     "probability_threshold": 0.3,
     "validation_mean_dice": 0.8862353380466721,

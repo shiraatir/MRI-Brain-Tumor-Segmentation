@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 Tune the probability threshold of the best U-Net checkpoint.
 
@@ -376,7 +380,7 @@ def main() -> None:
     best_row = summary_table.iloc[0]
 
     selected_configuration = {
-        "checkpoint": str(CHECKPOINT_PATH),
+        "checkpoint": str(CHECKPOINT_PATH.relative_to(PROJECT_ROOT)),
         "checkpoint_epoch": int(
             checkpoint["epoch"]
         ),

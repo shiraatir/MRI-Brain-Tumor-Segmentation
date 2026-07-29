@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 MRI Final Project
 Functions for loading BraTS H5 slices and data splits.

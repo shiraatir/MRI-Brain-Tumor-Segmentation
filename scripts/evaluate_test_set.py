@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 Final evaluation of the locked classical baseline and U-Net
 on the complete test set.

@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 from src.data_loading import (
     get_split_files,
     load_h5_slice,

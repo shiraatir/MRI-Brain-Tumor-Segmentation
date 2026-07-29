@@ -1,3 +1,7 @@
+# Authors:
+# Shira Atir, ID: 209166701
+# Roni Dvir, ID: 206628646
+
 """
 MRI Final Project
 Create reproducible patient-level train, validation, and test splits.
