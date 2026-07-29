@@ -1,0 +1,5 @@
+category,volume_id,baseline_dice,unet_dice,baseline_iou,unet_iou,dice_difference_unet_minus_baseline,selection_explanation
+both_models_performed_well,261,0.5200461216632015,0.9431412170381316,0.3513934652123346,0.8924004154982365,0.42309509537493006,Highest minimum Dice across the two methods.
+both_models_performed_poorly,87,0.0,0.2705077512081842,0.0,0.1564087676005225,0.2705077512081842,Lowest maximum Dice across the two methods.
+unet_good_baseline_poor,317,0.0785415476054406,0.8902514672901656,0.0408760061960021,0.8022100872855484,0.811709919684725,Largest positive Dice improvement of U-Net over the baseline.
+closest_case_to_baseline_advantage,210,0.4999114242302425,0.8841042603930375,0.3332546039647807,0.7922821362365217,0.384192836162795,No test volume had a higher baseline Dice than U-Net. This is the remaining volume with the smallest U-Net advantage.
