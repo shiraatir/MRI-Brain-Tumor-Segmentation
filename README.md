@@ -43,7 +43,14 @@ Each H5 slice contains:
 - Segmentation-mask shape: `(240, 240, 3)`
 - Binary whole-tumor mask: union of the three tumor-mask channels
 
-The MRI channels are currently referred to as `Channel 0` through `Channel 3` because their exact index-to-modality mapping is kept unassigned until it is verified from the dataset documentation.
+The MRI channel mapping was confirmed by the course staff and is:
+
+* `Channel 0` — FLAIR
+* `Channel 1` — T1
+* `Channel 2` — contrast-enhanced T1 (T1ce)
+* `Channel 3` — T2
+
+All four MRI modalities are used as input to both segmentation approaches.
 
 ### Dataset Size
 
